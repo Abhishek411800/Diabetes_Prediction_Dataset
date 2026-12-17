@@ -1,9 +1,15 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import os
 
 # Load Model
-model = joblib.load("model.pkl")
+model_path = os.path.join(
+    os.path.dirname(__file__),
+    "model.pk1"
+)
+
+model = joblib.load(model_path)
 
 st.title("Diabetes Prediction System")
 
